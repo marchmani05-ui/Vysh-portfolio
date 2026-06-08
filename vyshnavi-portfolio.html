@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="M. M. Vyshnavi Kameswari - Digital Marketing Specialist, Performance Marketer, Meta Ads Expert">
+<title>Vyshnavi Kameswari | Digital Marketing Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bronze: #CD7F32;
+    --bronze-light: #E8A84E;
+    --bronze-dark: #A0601E;
+    --cream: #FAF7F2;
+    --ink: #0F172A;
+    --muted: #64748B;
+    --white: #FFFFFF;
+    --glass: rgba(205,127,50,0.08);
+    --glass-border: rgba(205,127,50,0.2);
+    --section-pad: 120px 5vw;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #0A0A08;
+    color: var(--white);
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  /* CUSTOM CURSOR */
+  .cursor { position: fixed; width: 10px; height: 10px; background: var(--bronze); border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%,-50%); transition: transform 0.1s; mix-blend-mode: difference; }
+  .cursor-ring { position: fixed; width: 36px; height: 36px; border: 1px solid var(--bronze); border-radius: 50%; pointer-events: none; z-index: 9998; transform: translate(-50%,-50%); transition: all 0.15s ease; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 24px 5vw;
+    display: flex; align-items: center; justify-content: space-between;
+    transition: all 0.4s ease;
+  }
+  nav.scrolled { background: rgba(10,10,8,0.92); backdrop-filter: blur(20px); padding: 16px 5vw; border-bottom: 1px solid rgba(205,127,50,0.15); }
+  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--white); letter-spacing: 0.04em; }
+  .nav-logo span { color: var(--bronze); }
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+  .nav-links a { color: rgba(255,255,255,0.65); text-decoration: none; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--bronze); }
+  .nav-cta { background: var(--bronze); color: var(--ink); padding: 10px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: all 0.3s; }
+  .nav-cta:hover { background: var(--bronze-light); transform: translateY(-1px); }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 120px 5vw 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg-grid {
+    position: absolute; inset: 0;
+    background-image: 
+      linear-gradient(rgba(205,127,50,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(205,127,50,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+  }
+  .hero-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(205,127,50,0.12) 0%, transparent 70%);
+    top: 50%; left: 50%; transform: translate(-50%,-50%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--bronze); margin-bottom: 28px;
+  }
+  .hero-eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--bronze); }
+  .hero-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 6vw, 88px);
+    font-weight: 700;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+    color: var(--white);
+  }
+  .hero-name em { color: var(--bronze); font-style: italic; }
+  .hero-title {
+    font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 28px;
+  }
+  .hero-desc {
+    font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.6);
+    max-width: 500px; margin-bottom: 44px;
+  }
+  .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--bronze); color: var(--ink);
+    padding: 14px 36px; font-size: 13px; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    transition: all 0.3s; display: inline-block;
+  }
+  .btn-primary:hover { background: var(--bronze-light); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(205,127,50,0.3); }
+  .btn-outline {
+    border: 1px solid rgba(255,255,255,0.25); color: var(--white);
+    padding: 14px 36px; font-size: 13px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    transition: all 0.3s; display: inline-block;
+  }
+  .btn-outline:hover { border-color: var(--bronze); color: var(--bronze); }
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; }
+  .hero-tag {
+    border: 1px solid rgba(205,127,50,0.3); color: var(--bronze);
+    padding: 6px 16px; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase; border-radius: 100px;
+    transition: all 0.3s;
+  }
+  .hero-tag:hover { background: rgba(205,127,50,0.1); }
+
+  /* HERO RIGHT - Stats Card */
+  .hero-visual { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+  .hero-avatar {
+    width: 260px; height: 310px;
+    background: linear-gradient(135deg, rgba(205,127,50,0.15), rgba(205,127,50,0.04));
+    border: 1px solid rgba(205,127,50,0.3);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  .hero-avatar::before {
+    content: 'VK';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px; font-weight: 700;
+    color: rgba(205,127,50,0.3);
+  }
+  .hero-avatar::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 60%;
+    background: linear-gradient(transparent, rgba(205,127,50,0.08));
+  }
+  .hero-stat-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; max-width: 360px; }
+  .stat-card {
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(205,127,50,0.15);
+    border-radius: 4px; padding: 18px;
+    transition: all 0.3s;
+  }
+  .stat-card:hover { background: rgba(205,127,50,0.06); border-color: rgba(205,127,50,0.3); transform: translateY(-2px); }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 700; color: var(--bronze);
+    line-height: 1;
+  }
+  .stat-label { font-size: 11px; color: var(--muted); margin-top: 4px; letter-spacing: 0.04em; }
+
+  /* DIVIDER */
+  .section-divider { width: 100%; height: 1px; background: linear-gradient(90deg, transparent, rgba(205,127,50,0.3), transparent); margin: 0; }
+
+  /* SECTION SHARED */
+  section { padding: var(--section-pad); position: relative; }
+  .section-header { margin-bottom: 72px; }
+  .section-label {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--bronze); display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+  }
+  .section-label::after { content: ''; flex: 1; max-width: 40px; height: 1px; background: var(--bronze); }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 700; line-height: 1.05;
+    color: var(--white);
+  }
+  .section-title em { color: var(--bronze); font-style: italic; }
+  .section-subtitle { font-size: 16px; color: rgba(255,255,255,0.5); margin-top: 16px; max-width: 560px; line-height: 1.7; }
+
+  /* ABOUT */
+  #about { background: #0D0D0B; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start; }
+  .about-intro { font-size: 22px; font-family: 'Cormorant Garamond', serif; line-height: 1.6; color: rgba(255,255,255,0.85); margin-bottom: 28px; }
+  .about-body { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.85; margin-bottom: 32px; }
+  .expertise-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chip {
+    background: rgba(205,127,50,0.08); border: 1px solid rgba(205,127,50,0.2);
+    color: rgba(205,127,50,0.9); padding: 7px 16px;
+    font-size: 12px; font-weight: 500; letter-spacing: 0.04em;
+    border-radius: 2px; transition: all 0.25s;
+  }
+  .chip:hover { background: rgba(205,127,50,0.16); transform: translateY(-1px); }
+  .about-goal { margin-top: 32px; padding: 24px; border-left: 2px solid var(--bronze); background: rgba(205,127,50,0.04); border-radius: 0 4px 4px 0; }
+  .about-goal p { font-size: 15px; color: rgba(255,255,255,0.6); line-height: 1.75; font-style: italic; }
+
+  /* SKILLS */
+  #skills { background: #0A0A08; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .skill-card {
+    background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 4px; padding: 20px;
+    transition: all 0.35s; position: relative; overflow: hidden;
+  }
+  .skill-card::before {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(205,127,50,0.08) 0%, transparent 60%);
+    opacity: 0; transition: opacity 0.35s;
+  }
+  .skill-card:hover { border-color: rgba(205,127,50,0.3); transform: translateY(-4px); }
+  .skill-card:hover::before { opacity: 1; }
+  .skill-name { font-size: 13px; font-weight: 600; color: var(--white); margin-bottom: 14px; }
+  .skill-bar { height: 2px; background: rgba(255,255,255,0.08); border-radius: 1px; overflow: hidden; }
+  .skill-fill { height: 100%; background: linear-gradient(90deg, var(--bronze-dark), var(--bronze-light)); border-radius: 1px; width: 0; transition: width 1.2s cubic-bezier(0.25,0.46,0.45,0.94); }
+  .skill-pct { font-size: 11px; color: var(--bronze); margin-top: 8px; font-weight: 600; }
+
+  /* CERTIFICATIONS */
+  #certifications { background: #0D0D0B; }
+  .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+  .cert-card {
+    background: rgba(205,127,50,0.04);
+    border: 1px solid rgba(205,127,50,0.15);
+    border-radius: 4px; padding: 32px;
+    transition: all 0.35s; position: relative;
+  }
+  .cert-card:hover { transform: translateY(-6px); border-color: rgba(205,127,50,0.4); background: rgba(205,127,50,0.08); box-shadow: 0 24px 60px rgba(0,0,0,0.4); }
+  .cert-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--bronze-dark), var(--bronze));
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; margin-bottom: 20px;
+  }
+  .cert-title { font-size: 16px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+  .cert-body { font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .cert-badge { display: inline-block; margin-top: 16px; background: rgba(205,127,50,0.15); color: var(--bronze); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 12px; border-radius: 2px; }
+
+  /* EXPERIENCE TIMELINE */
+  #experience { background: #0A0A08; }
+  .timeline { position: relative; padding-left: 40px; }
+  .timeline::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: linear-gradient(to bottom, transparent, rgba(205,127,50,0.4), transparent); }
+  .timeline-item { position: relative; margin-bottom: 64px; }
+  .timeline-dot { position: absolute; left: -47px; top: 4px; width: 14px; height: 14px; background: var(--bronze); border-radius: 50%; border: 3px solid #0A0A08; box-shadow: 0 0 0 1px var(--bronze); }
+  .timeline-date { font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--bronze); margin-bottom: 12px; }
+  .timeline-role { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+  .timeline-company { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+  .timeline-list { list-style: none; }
+  .timeline-list li { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.7; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); padding-left: 20px; position: relative; }
+  .timeline-list li::before { content: '→'; position: absolute; left: 0; color: var(--bronze); font-size: 12px; top: 9px; }
+  .expertise-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .exp-tag { background: rgba(205,127,50,0.1); border: 1px solid rgba(205,127,50,0.2); color: var(--bronze); font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 2px; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  /* CASE STUDIES */
+  #case-studies { background: #0D0D0B; }
+  .case-studies-grid { display: flex; flex-direction: column; gap: 48px; }
+  .case-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 4px; overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .case-card:hover { border-color: rgba(205,127,50,0.25); }
+  .case-card-inner { display: grid; grid-template-columns: 1fr 1.2fr; }
+  .case-card-content { padding: 48px; }
+  .case-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 80px; line-height: 1;
+    color: rgba(205,127,50,0.1);
+    margin-bottom: -16px;
+  }
+  .case-label { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bronze); margin-bottom: 12px; }
+  .case-title { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 8px; }
+  .case-objective { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+  .case-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+  .metric-box { background: rgba(205,127,50,0.06); border: 1px solid rgba(205,127,50,0.12); border-radius: 4px; padding: 16px; }
+  .metric-val { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--bronze); }
+  .metric-key { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .case-achievement { margin-top: 20px; padding: 18px; background: rgba(205,127,50,0.04); border-left: 2px solid var(--bronze); }
+  .case-achievement p { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.7; }
+  .case-visual {
+    background: linear-gradient(135deg, rgba(205,127,50,0.06), rgba(205,127,50,0.02));
+    border-left: 1px solid rgba(205,127,50,0.1);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 48px 32px; gap: 16px;
+  }
+  .mock-dashboard {
+    width: 100%; background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 4px; padding: 20px;
+  }
+  .mock-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .mock-row:last-child { border-bottom: none; }
+  .mock-key { font-size: 12px; color: var(--muted); }
+  .mock-val { font-size: 13px; color: var(--white); font-weight: 600; }
+  .mock-bar-wrap { margin-top: 16px; }
+  .mock-bar-label { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+  .mock-bar { height: 6px; background: rgba(255,255,255,0.06); border-radius: 3px; overflow: hidden; margin-bottom: 10px; }
+  .mock-bar-fill { height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--bronze-dark), var(--bronze-light)); }
+
+  /* PORTFOLIO GRID */
+  #portfolio { background: #0A0A08; }
+  .portfolio-filter { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; }
+  .filter-btn {
+    padding: 8px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,0.12); color: var(--muted);
+    background: transparent; cursor: pointer; border-radius: 2px; transition: all 0.25s;
+  }
+  .filter-btn:hover, .filter-btn.active { border-color: var(--bronze); color: var(--bronze); background: rgba(205,127,50,0.08); }
+  .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .portfolio-item {
+    background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 4px; overflow: hidden; position: relative;
+    transition: all 0.35s; cursor: pointer;
+  }
+  .portfolio-item:hover { border-color: rgba(205,127,50,0.3); transform: translateY(-4px); }
+  .portfolio-img {
+    height: 180px;
+    background: linear-gradient(135deg, rgba(205,127,50,0.12), rgba(205,127,50,0.04));
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  .portfolio-img-overlay {
+    position: absolute; inset: 0;
+    background: rgba(205,127,50,0.85);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .portfolio-item:hover .portfolio-img-overlay { opacity: 1; }
+  .portfolio-overlay-text { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
+  .portfolio-content { padding: 24px; }
+  .portfolio-cat { font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bronze); margin-bottom: 8px; }
+  .portfolio-name { font-size: 16px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+  .portfolio-result { font-size: 13px; color: var(--muted); }
+  .portfolio-icon { font-size: 36px; color: rgba(205,127,50,0.25); }
+
+  /* ACHIEVEMENTS */
+  #achievements { background: #0D0D0B; }
+  .achievements-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px; }
+  .achievement-card {
+    border: 1px solid rgba(205,127,50,0.2); border-radius: 4px;
+    padding: 36px 28px; text-align: center;
+    transition: all 0.35s; background: rgba(205,127,50,0.03);
+  }
+  .achievement-card:hover { background: rgba(205,127,50,0.08); transform: translateY(-4px); border-color: rgba(205,127,50,0.4); }
+  .achievement-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px; font-weight: 700; color: var(--bronze); line-height: 1;
+  }
+  .achievement-label { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+
+  /* TESTIMONIALS */
+  #testimonials { background: #0A0A08; }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+  .testimonial-card {
+    background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 4px; padding: 36px;
+    transition: all 0.35s;
+  }
+  .testimonial-card:hover { border-color: rgba(205,127,50,0.25); transform: translateY(-4px); }
+  .testimonial-quote { font-size: 32px; color: var(--bronze); line-height: 1; margin-bottom: 16px; font-family: 'Cormorant Garamond', serif; }
+  .testimonial-text { font-size: 15px; color: rgba(255,255,255,0.65); line-height: 1.8; font-style: italic; margin-bottom: 28px; }
+  .testimonial-author { display: flex; align-items: center; gap: 14px; }
+  .testimonial-avatar { width: 44px; height: 44px; background: rgba(205,127,50,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--bronze); font-size: 15px; }
+  .testimonial-name { font-size: 14px; font-weight: 600; color: var(--white); }
+  .testimonial-biz { font-size: 12px; color: var(--muted); }
+
+  /* CONTACT */
+  #contact { background: #0D0D0B; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start; }
+  .contact-info h3 { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 700; color: var(--white); margin-bottom: 20px; }
+  .contact-info p { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.8; margin-bottom: 36px; }
+  .contact-links { display: flex; flex-direction: column; gap: 16px; }
+  .contact-link { display: flex; align-items: center; gap: 14px; text-decoration: none; color: rgba(255,255,255,0.6); font-size: 14px; transition: color 0.25s; }
+  .contact-link:hover { color: var(--bronze); }
+  .contact-link-icon { width: 40px; height: 40px; border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 18px; transition: all 0.25s; }
+  .contact-link:hover .contact-link-icon { border-color: var(--bronze); background: rgba(205,127,50,0.1); }
+  .contact-form { display: flex; flex-direction: column; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 8px; }
+  .form-group label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .form-group input, .form-group textarea {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 2px; padding: 14px 18px;
+    color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 14px;
+    transition: border-color 0.25s; outline: none; resize: none;
+  }
+  .form-group input:focus, .form-group textarea:focus { border-color: var(--bronze); background: rgba(205,127,50,0.04); }
+  .form-group textarea { height: 140px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  /* FOOTER */
+  footer {
+    padding: 40px 5vw; border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+  }
+  footer p { font-size: 13px; color: var(--muted); }
+  footer span { color: var(--bronze); }
+  .footer-socials { display: flex; gap: 16px; }
+  .footer-social { color: var(--muted); text-decoration: none; font-size: 13px; transition: color 0.25s; }
+  .footer-social:hover { color: var(--bronze); }
+
+  /* ANIMATIONS */
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    :root { --section-pad: 72px 5vw; }
+    #hero { grid-template-columns: 1fr; padding: 100px 5vw 60px; }
+    .hero-visual { display: none; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+    .case-card-inner { grid-template-columns: 1fr; }
+    .case-visual { display: none; }
+    nav { padding: 16px 5vw; }
+    .nav-links { display: none; }
+    .stat-num { font-size: 28px; }
+  }
+  @media (max-width: 600px) {
+    .hero-name { font-size: 40px; }
+    .section-title { font-size: 32px; }
+    .form-row { grid-template-columns: 1fr; }
+    .case-metrics { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">V<span>.</span>K</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#case-studies">Work</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#achievements">Results</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Let's Talk</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Available for Projects</div>
+    <h1 class="hero-name reveal">
+      M. M.<br><em>Vyshnavi</em><br>Kameswari
+    </h1>
+    <p class="hero-title reveal reveal-delay-1">Performance Marketer · Meta Ads Specialist · Digital Marketing Professional</p>
+    <p class="hero-desc reveal reveal-delay-2">
+      Helping businesses scale through data-driven advertising, lead generation, campaign optimization, and digital growth strategies.
+    </p>
+    <div class="hero-btns reveal reveal-delay-3">
+      <a href="#case-studies" class="btn-primary">View Portfolio</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+    <div class="hero-tags reveal reveal-delay-4">
+      <span class="hero-tag">Meta Ads Specialist</span>
+      <span class="hero-tag">Lead Generation Expert</span>
+      <span class="hero-tag">Performance Marketer</span>
+      <span class="hero-tag">Campaign Strategist</span>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-avatar"></div>
+    <div class="hero-stat-cards">
+      <div class="stat-card">
+        <div class="stat-num" data-target="208">0</div>
+        <div class="stat-label">K+ People Reached</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="256">0</div>
+        <div class="stat-label">K+ Impressions</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">₹46</div>
+        <div class="stat-label">Cost Per Lead</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="13">0</div>
+        <div class="stat-label">Leads Generated</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">Turning Ad Spend Into<br><em>Measurable Growth</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="reveal">
+      <p class="about-intro">
+        A passionate digital marketer specializing in performance marketing and paid advertising — with a results-first approach.
+      </p>
+      <p class="about-body">
+        I help brands generate awareness, leads, and measurable business growth through strategic digital campaigns. With deep expertise in Meta Ads ecosystem, I craft campaigns that not only reach the right people but convert them into real business outcomes.
+      </p>
+      <p class="about-body">
+        My goal is to transform marketing budgets into measurable business outcomes through data-driven decisions and creative execution.
+      </p>
+      <div class="about-goal">
+        <p>"I believe great marketing isn't about spending more — it's about spending smarter. Every rupee invested should return with data, insight, and growth."</p>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <p style="font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze);margin-bottom:20px;">Core Expertise</p>
+      <div class="expertise-chips">
+        <span class="chip">Meta Ads Management</span>
+        <span class="chip">Facebook Ads</span>
+        <span class="chip">Instagram Ads</span>
+        <span class="chip">Lead Generation Campaigns</span>
+        <span class="chip">Social Media Marketing</span>
+        <span class="chip">Campaign Optimization</span>
+        <span class="chip">Audience Research</span>
+        <span class="chip">Conversion Tracking</span>
+        <span class="chip">Digital Strategy</span>
+        <span class="chip">Performance Analysis</span>
+        <span class="chip">Retargeting</span>
+        <span class="chip">A/B Testing</span>
+        <span class="chip">Google Ads</span>
+        <span class="chip">Content Marketing</span>
+        <span class="chip">Marketing Analytics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header reveal">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title">Technical <em>Proficiency</em></h2>
+    <p class="section-subtitle">A comprehensive toolkit built through hands-on campaign management and continuous learning.</p>
+  </div>
+  <div class="skills-grid" id="skills-grid">
+    <!-- JS populated -->
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-header reveal">
+    <div class="section-label">Credentials</div>
+    <h2 class="section-title">Certifications &amp; <em>Training</em></h2>
+  </div>
+  <div class="certs-grid">
+    <div class="cert-card reveal">
+      <div class="cert-icon">🎯</div>
+      <div class="cert-title">Digital Marketing Certification</div>
+      <div class="cert-body">Comprehensive certification covering all facets of digital marketing strategy, analytics, and execution.</div>
+      <span class="cert-badge">Certified</span>
+    </div>
+    <div class="cert-card reveal reveal-delay-1">
+      <div class="cert-icon">📊</div>
+      <div class="cert-title">Meta Ads Certification</div>
+      <div class="cert-body">Specialized certification in Meta advertising platform, campaign management, and optimization best practices.</div>
+      <span class="cert-badge">Meta Certified</span>
+    </div>
+    <div class="cert-card reveal reveal-delay-2">
+      <div class="cert-icon">📱</div>
+      <div class="cert-title">Social Media Marketing Certification</div>
+      <div class="cert-body">Advanced certification in social media strategy, content marketing, and community management across platforms.</div>
+      <span class="cert-badge">Certified</span>
+    </div>
+    <div class="cert-card reveal reveal-delay-3">
+      <div class="cert-icon">🔍</div>
+      <div class="cert-title">Google Ads Fundamentals</div>
+      <div class="cert-body">Foundational Google Ads certification covering search, display, and performance campaign management.</div>
+      <span class="cert-badge">Google Certified</span>
+    </div>
+    <div class="cert-card reveal reveal-delay-4">
+      <div class="cert-icon">🚀</div>
+      <div class="cert-title">Performance Marketing Training</div>
+      <div class="cert-body">Specialized training in performance-driven marketing, ROAS optimization, and growth hacking techniques.</div>
+      <span class="cert-badge">Trained</span>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-header reveal">
+    <div class="section-label">Experience</div>
+    <h2 class="section-title">Professional <em>Journey</em></h2>
+  </div>
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2023 — Present</div>
+      <div class="timeline-role">Digital Marketing Specialist</div>
+      <div class="timeline-company">Performance Marketing & Meta Ads · India</div>
+      <ul class="timeline-list">
+        <li>Managed high-performance Meta advertising campaigns for diverse clients across industries</li>
+        <li>Optimized lead generation funnels achieving sub-₹50 cost per qualified lead</li>
+        <li>Conducted in-depth audience research and segmentation for precise ad targeting</li>
+        <li>Improved campaign ROAS through continuous creative testing and bid optimization</li>
+        <li>Generated measurable business results — brand awareness reaching 200K+ people per campaign</li>
+        <li>Developed comprehensive social media strategies aligned with business objectives</li>
+        <li>Analyzed campaign metrics and prepared detailed performance reports with actionable insights</li>
+      </ul>
+      <div class="expertise-tags">
+        <span class="exp-tag">Meta Ads</span>
+        <span class="exp-tag">Lead Generation</span>
+        <span class="exp-tag">Campaign Scaling</span>
+        <span class="exp-tag">Audience Segmentation</span>
+        <span class="exp-tag">Creative Testing</span>
+        <span class="exp-tag">Analytics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CASE STUDIES -->
+<section id="case-studies">
+  <div class="section-header reveal">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title">Campaign Results &amp;<br><em>Case Studies</em></h2>
+    <p class="section-subtitle">Real campaigns. Real results. Here's how data-driven performance marketing creates measurable business impact.</p>
+  </div>
+
+  <div class="case-studies-grid">
+
+    <!-- CASE 01 -->
+    <div class="case-card reveal">
+      <div class="case-card-inner">
+        <div class="case-content">
+          <div class="case-num">01</div>
+          <div class="case-label">Brand Awareness Campaign</div>
+          <div class="case-title">Sri Sai Opticals — Mass Reach</div>
+          <div class="case-objective">Objective: Brand Awareness &amp; Local Visibility</div>
+          <div class="case-metrics">
+            <div class="metric-box">
+              <div class="metric-val">208,044</div>
+              <div class="metric-key">People Reached</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">256,224</div>
+              <div class="metric-key">Total Impressions</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹593</div>
+              <div class="metric-key">Total Ad Spend</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹2.85</div>
+              <div class="metric-key">CPM (Per 1,000 Reached)</div>
+            </div>
+          </div>
+          <div class="case-achievement">
+            <p>Generated over 208,000 reach with less than ₹600 spend — an extraordinary efficiency ratio, maximizing local brand awareness and audience visibility for a retail optical business.</p>
+          </div>
+        </div>
+        <div class="case-visual">
+          <div class="mock-dashboard">
+            <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-bottom:16px;">Campaign Performance</div>
+            <div class="mock-row"><span class="mock-key">Reach</span><span class="mock-val">208,044</span></div>
+            <div class="mock-row"><span class="mock-key">Impressions</span><span class="mock-val">256,224</span></div>
+            <div class="mock-row"><span class="mock-key">Spend</span><span class="mock-val">₹593.00</span></div>
+            <div class="mock-row"><span class="mock-key">CPM</span><span class="mock-val">₹2.85</span></div>
+            <div class="mock-bar-wrap">
+              <div class="mock-bar-label"><span>Reach Efficiency</span><span>Exceptional</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:96%"></div></div>
+              <div class="mock-bar-label"><span>Impression Rate</span><span>High</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:88%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 02 -->
+    <div class="case-card reveal">
+      <div class="case-card-inner">
+        <div class="case-content">
+          <div class="case-num">02</div>
+          <div class="case-label">Audience Reach Campaign</div>
+          <div class="case-title">Sri Sai Opticals — Visibility Drive</div>
+          <div class="case-objective">Objective: Audience Reach &amp; Maximum Visibility</div>
+          <div class="case-metrics">
+            <div class="metric-box">
+              <div class="metric-val">208,044</div>
+              <div class="metric-key">Total Reach</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">256,224</div>
+              <div class="metric-key">Impressions</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹2.85</div>
+              <div class="metric-key">Cost Efficiency (CPM)</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">1.23x</div>
+              <div class="metric-key">Avg. Frequency</div>
+            </div>
+          </div>
+          <div class="case-achievement">
+            <p>Achieved strong audience penetration with high visibility and an effective awareness strategy. Optimized audience delivery ensured maximum exposure within the hyper-local targeting parameters.</p>
+          </div>
+        </div>
+        <div class="case-visual">
+          <div class="mock-dashboard">
+            <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-bottom:16px;">Audience Insights</div>
+            <div class="mock-row"><span class="mock-key">Platform</span><span class="mock-val">Facebook + Instagram</span></div>
+            <div class="mock-row"><span class="mock-key">Audience Penetration</span><span class="mock-val">Strong</span></div>
+            <div class="mock-row"><span class="mock-key">Visibility Score</span><span class="mock-val">High</span></div>
+            <div class="mock-row"><span class="mock-key">Delivery Status</span><span class="mock-val" style="color:#4ade80">Optimized ✓</span></div>
+            <div class="mock-bar-wrap">
+              <div class="mock-bar-label"><span>Audience Coverage</span><span>95%</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:95%"></div></div>
+              <div class="mock-bar-label"><span>Ad Relevance</span><span>High</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:82%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 03 -->
+    <div class="case-card reveal">
+      <div class="case-card-inner">
+        <div class="case-content">
+          <div class="case-num">03</div>
+          <div class="case-label">Lead Generation Campaign</div>
+          <div class="case-title">Digital Nest Institute — Student Admissions</div>
+          <div class="case-objective">Location: Madhapur, Hyderabad &nbsp;·&nbsp; Objective: Lead Generation</div>
+          <div class="case-metrics">
+            <div class="metric-box">
+              <div class="metric-val">13</div>
+              <div class="metric-key">Leads Generated</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹46.36</div>
+              <div class="metric-key">Cost Per Lead</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">3</div>
+              <div class="metric-key">Admissions Converted</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹201</div>
+              <div class="metric-key">Cost Per Admission</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">₹602.63</div>
+              <div class="metric-key">Total Spend</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">24.5%</div>
+              <div class="metric-key">Lead Conversion Rate</div>
+            </div>
+          </div>
+          <div class="case-achievement">
+            <p>Generated 13 qualified leads at ₹46/lead, converting 3 into actual student admissions at just ₹201 per enrolled student. A 23% lead-to-admission conversion rate demonstrates exceptional funnel quality and targeting precision.</p>
+          </div>
+        </div>
+        <div class="case-visual">
+          <div class="mock-dashboard">
+            <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-bottom:16px;">Lead Funnel Performance</div>
+            <div class="mock-row"><span class="mock-key">Impressions</span><span class="mock-val">5,718</span></div>
+            <div class="mock-row"><span class="mock-key">Reach</span><span class="mock-val">4,127</span></div>
+            <div class="mock-row"><span class="mock-key">Clicks</span><span class="mock-val">53</span></div>
+            <div class="mock-row"><span class="mock-key">Leads</span><span class="mock-val">13</span></div>
+            <div class="mock-row"><span class="mock-key">Admissions</span><span class="mock-val" style="color:#4ade80">3 Students ✓</span></div>
+            <div class="mock-bar-wrap">
+              <div class="mock-bar-label"><span>Click-to-Lead</span><span>24.5%</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:75%"></div></div>
+              <div class="mock-bar-label"><span>Lead-to-Admission</span><span>23%</span></div>
+              <div class="mock-bar"><div class="mock-bar-fill" style="width:68%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-header reveal">
+    <div class="section-label">Projects</div>
+    <h2 class="section-title">Campaign <em>Portfolio</em></h2>
+    <p class="section-subtitle">A curated selection of marketing campaigns and digital projects demonstrating range and results.</p>
+  </div>
+  <div class="portfolio-filter">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Meta Ads</button>
+    <button class="filter-btn">Lead Generation</button>
+    <button class="filter-btn">Awareness</button>
+    <button class="filter-btn">Social Media</button>
+  </div>
+  <div class="portfolio-grid">
+
+    <div class="portfolio-item reveal">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">📊</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Meta Ads · Awareness</div>
+        <div class="portfolio-name">Sri Sai Opticals — Reach Campaign</div>
+        <div class="portfolio-result">208K Reach · ₹593 Spend · ₹2.85 CPM</div>
+      </div>
+    </div>
+
+    <div class="portfolio-item reveal reveal-delay-1">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">🎯</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Lead Generation</div>
+        <div class="portfolio-name">Digital Nest Institute — Student Leads</div>
+        <div class="portfolio-result">13 Leads · ₹46.36 CPL · 3 Admissions</div>
+      </div>
+    </div>
+
+    <div class="portfolio-item reveal reveal-delay-2">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">📱</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Social Media Marketing</div>
+        <div class="portfolio-name">Instagram Brand Growth Campaign</div>
+        <div class="portfolio-result">Organic + Paid Strategy · Multi-platform</div>
+      </div>
+    </div>
+
+    <div class="portfolio-item reveal reveal-delay-3">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">🔥</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Performance Marketing</div>
+        <div class="portfolio-name">Local Business Awareness Drive</div>
+        <div class="portfolio-result">256K+ Impressions · Hyper-local targeting</div>
+      </div>
+    </div>
+
+    <div class="portfolio-item reveal reveal-delay-4">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">📈</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Campaign Optimization</div>
+        <div class="portfolio-name">Ad Creative A/B Testing</div>
+        <div class="portfolio-result">Creative performance analysis · CTR improvement</div>
+      </div>
+    </div>
+
+    <div class="portfolio-item reveal">
+      <div class="portfolio-img">
+        <div class="portfolio-icon">💡</div>
+        <div class="portfolio-img-overlay"><span class="portfolio-overlay-text">View Results →</span></div>
+      </div>
+      <div class="portfolio-content">
+        <div class="portfolio-cat">Audience Targeting</div>
+        <div class="portfolio-name">Retargeting & Lookalike Campaign</div>
+        <div class="portfolio-result">Custom audiences · Conversion optimization</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-header reveal" style="text-align:center;max-width:600px;margin:0 auto 72px;">
+    <div class="section-label" style="justify-content:center;">Results</div>
+    <h2 class="section-title">Impact by the <em>Numbers</em></h2>
+  </div>
+  <div class="achievements-grid">
+    <div class="achievement-card reveal">
+      <div class="achievement-num" data-target="208">0</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;">K+</div>
+      <div class="achievement-label">People Reached across campaigns</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-1">
+      <div class="achievement-num" data-target="256">0</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;">K+</div>
+      <div class="achievement-label">Impressions Delivered</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-2">
+      <div class="achievement-num" data-target="13">0</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;">+</div>
+      <div class="achievement-label">Leads Generated</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-3">
+      <div class="achievement-num" data-target="3">0</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;">+</div>
+      <div class="achievement-label">Admissions Converted</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-4">
+      <div class="achievement-num">₹46</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;">CPL</div>
+      <div class="achievement-label">Average Cost Per Lead</div>
+    </div>
+    <div class="achievement-card reveal">
+      <div class="achievement-num">3+</div>
+      <div style="font-size:13px;color:var(--bronze);font-weight:600;"></div>
+      <div class="achievement-label">Active Campaigns Managed</div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <div class="section-label">Testimonials</div>
+    <h2 class="section-title">What Clients <em>Say</em></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Vyshnavi managed our Meta advertising with exceptional skill. The reach and brand awareness she generated for our optical store was remarkable — over 200,000 people reached on a minimal budget.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">SS</div>
+        <div>
+          <div class="testimonial-name">Sri Sai Opticals</div>
+          <div class="testimonial-biz">Retail Optical Business</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-1">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">The lead generation campaign for our institute was beyond expectations. We received 13 quality leads and converted 3 students to actual admissions. The cost per lead was incredibly efficient.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">DN</div>
+        <div>
+          <div class="testimonial-name">Digital Nest Institute</div>
+          <div class="testimonial-biz">Education Institute, Hyderabad</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-2">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Professional, data-driven, and results-oriented. Vyshnavi understands how to allocate budget efficiently and delivers campaigns that genuinely grow businesses. Highly recommended for Meta Ads.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">CL</div>
+        <div>
+          <div class="testimonial-name">Client</div>
+          <div class="testimonial-biz">Business Owner, India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title" style="font-size:clamp(32px,4vw,52px);">Let's Grow Your <em>Business</em></h2>
+      <p style="font-size:15px;color:rgba(255,255,255,0.55);line-height:1.8;margin-top:20px;margin-bottom:36px;">
+        Ready to scale your brand with performance marketing? Let's discuss your goals, budget, and how Meta Ads can drive real business growth.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:vyshnavi@email.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          <span>vyshnavi@email.com</span>
+        </a>
+        <a href="https://linkedin.com" class="contact-link" target="_blank">
+          <div class="contact-link-icon">in</div>
+          <span>linkedin.com/in/vyshnavi-kameswari</span>
+        </a>
+        <a href="https://instagram.com" class="contact-link" target="_blank">
+          <div class="contact-link-icon">@</div>
+          <span>@vyshnavi.marketing</span>
+        </a>
+        <div class="contact-link">
+          <div class="contact-link-icon">📍</div>
+          <span>India (Available Remotely)</span>
+        </div>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your business and goals..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="align-self:flex-start;border:none;cursor:pointer;">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2024 <span>M. M. Vyshnavi Kameswari</span>. Digital Marketing Specialist.</p>
+  <div class="footer-socials">
+    <a href="#" class="footer-social">LinkedIn</a>
+    <a href="#" class="footer-social">Instagram</a>
+    <a href="#about" class="footer-social">About</a>
+    <a href="#contact" class="footer-social">Contact</a>
+  </div>
+</footer>
+
+<script>
+// Cursor
+const cursor = document.getElementById('cursor');
+const cursorRing = document.getElementById('cursor-ring');
+document.addEventListener('mousemove', e => {
+  cursor.style.left = e.clientX + 'px';
+  cursor.style.top = e.clientY + 'px';
+  cursorRing.style.left = e.clientX + 'px';
+  cursorRing.style.top = e.clientY + 'px';
+});
+document.querySelectorAll('a, button').forEach(el => {
+  el.addEventListener('mouseenter', () => { cursorRing.style.transform = 'translate(-50%,-50%) scale(1.5)'; cursorRing.style.borderColor = 'var(--bronze)'; });
+  el.addEventListener('mouseleave', () => { cursorRing.style.transform = 'translate(-50%,-50%) scale(1)'; cursorRing.style.borderColor = ''; });
+});
+
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); });
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Skills data
+const skills = [
+  { name: 'Meta Ads', pct: 95 },
+  { name: 'Facebook Ads', pct: 92 },
+  { name: 'Instagram Ads', pct: 90 },
+  { name: 'Lead Generation', pct: 93 },
+  { name: 'Google Ads', pct: 75 },
+  { name: 'Social Media Marketing', pct: 88 },
+  { name: 'Campaign Optimization', pct: 90 },
+  { name: 'Performance Marketing', pct: 92 },
+  { name: 'Audience Targeting', pct: 91 },
+  { name: 'Marketing Analytics', pct: 85 },
+  { name: 'Conversion Tracking', pct: 87 },
+  { name: 'Retargeting', pct: 88 },
+  { name: 'Content Marketing', pct: 80 },
+  { name: 'Canva', pct: 85 },
+  { name: 'Meta Business Suite', pct: 93 },
+  { name: 'Google Analytics', pct: 78 },
+  { name: 'Marketing Strategy', pct: 87 },
+];
+
+const grid = document.getElementById('skills-grid');
+skills.forEach((s, i) => {
+  const card = document.createElement('div');
+  card.className = 'skill-card reveal' + (i % 4 === 0 ? '' : ' reveal-delay-' + (i % 4));
+  card.innerHTML = `
+    <div class="skill-name">${s.name}</div>
+    <div class="skill-bar"><div class="skill-fill" data-pct="${s.pct}"></div></div>
+    <div class="skill-pct">${s.pct}%</div>
+  `;
+  grid.appendChild(card);
+  observer.observe(card);
+});
+
+// Animate skill bars
+const skillObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const fills = e.target.querySelectorAll('.skill-fill');
+      fills.forEach(f => { f.style.width = f.dataset.pct + '%'; });
+    }
+  });
+}, { threshold: 0.3 });
+setTimeout(() => {
+  document.querySelectorAll('.skill-card').forEach(c => skillObserver.observe(c));
+}, 300);
+
+// Counter animation
+function animateCounter(el, target, suffix) {
+  let start = 0;
+  const dur = 1800;
+  const step = dur / 60;
+  const inc = target / (dur / 16);
+  let cur = 0;
+  const timer = setInterval(() => {
+    cur += inc;
+    if (cur >= target) { cur = target; clearInterval(timer); }
+    el.textContent = Math.round(cur) + (suffix || '');
+  }, 16);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting && e.target.dataset.target) {
+      const target = parseInt(e.target.dataset.target);
+      animateCounter(e.target, target);
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+
+// Portfolio filter
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+
+// Form submit
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = 'Message Sent! ✓';
+  btn.style.background = '#22c55e';
+  btn.style.color = '#fff';
+  setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; btn.style.color = ''; e.target.reset(); }, 3000);
+}
+</script>
+</body>
+</html>
